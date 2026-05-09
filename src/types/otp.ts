@@ -1,0 +1,1 @@
+export interface OTPRecord { id: string; label: string; secret: string; algorithm: 'SHA1' | 'SHA256' | 'SHA512'; digits: number; step: number; createdAt: string; }
